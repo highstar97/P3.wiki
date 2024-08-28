@@ -38,7 +38,7 @@
         UP3DamageNumberWidget* CurrentDamageNumberWidget = DamageNumberWidgetArray[DamageNumberWidgetIndex++];
         if (DamageNumberWidgetIndex == DamageNumberWidgetArray.Num())
         {
-	   DamageNumberWidgetIndex = 0;
+	       DamageNumberWidgetIndex = 0;
         }
 
         CurrentDamageNumberWidget->SetPositionInViewport(WidgetPosition);
